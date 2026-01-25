@@ -13,4 +13,5 @@ print(df.shape)
 
 BP = df[["HouseAge"]].boxplot()
 BP.set_title("California Housing Data - HouseAge Boxplot")
+fig = BP.get_figure()
 fig.savefig("figs/boxplot.png")
